@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sparkle Palace — Affordable • Reliable • Detailed</title>
+  <meta name="description" content="Sparkle Palace cleaning services — Basic, Deep, Move-In/Move-Out, Airbnb turnovers. Serving Indianapolis. Contact: 317-804-1361" />
+  <style>
+    /* ===========================
+       Sparkle Palace — Single File Site
+       Edit text between <!-- EDIT --> comments
+       =========================== */
+
+    :root{
+      --bg:#fffdfc;
+      --accent:#0b63ff; /* bold blue */
+      --accent-2:#ffd300; /* yellow */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --radius:14px;
+      --maxw:1100px;
+      --pad:18px;
+      --shadow: 0 6px 24px rgba(11,99,255,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:#0f1724;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, #f7f9ff 0%, var(--bg) 40%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:30px 18px;
+      display:flex;
+      justify-content:center;
+      font-size:16px;
+    }
+
+    .site{
+      width:100%;
+      max-width:var(--maxw);
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:22px;
+    }
+
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo{
+      width:58px;
+      height:58px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),#2b8cff);
+      display:grid;
+      place-items:center;
+      color:white;
+      font-weight:700;
+      box-shadow: var(--shadow);
+    }
+    .brand h1{font-size:18px;margin:0}
+    .brand p{margin:0;color:var(--muted);font-size:13px}
+
+    nav a{
+      margin-left:14px;
+      text-decoration:none;
+      color:var(--muted);
+      font-weight:600;
+      font-size:14px;
+    }
+    .cta{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      background:var(--accent);
+      color:white;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow: 0 6px 18px rgba(11,99,255,0.16);
+    }
+    main {
+      background:transparent;
+    }
+
+    /* HERO */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+      align-items:center;
+      margin-bottom:28px;
+    }
+    .hero-card{
+      background:linear-gradient(180deg,#fff,#fbfdff);
+      border-radius:var(--radius);
+      padding:24px;
+      box-shadow:var(--shadow);
+    }
+    .hero-grid{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+    .hero-left{flex:1;min-width:240px}
+    .tag{
+      display:inline-block;
+      background:rgba(11,99,255,0.08);
+      color:var(--accent);
+      padding:6px 10px;
+      border-radius:999px;
+      font-weight:700;
+      font-size:13px;
+      margin-bottom:12px;
+    }
+    h2{margin:0 0 10px 0;font-size:26px;}
+    p.lead{margin:0;color:var(--muted);}
+
+    .hero-stats{
+      display:flex;
+      gap:12px;
+      margin-top:14px;
+      flex-wrap:wrap;
+    }
+    .stat{
+      background:#fff;
+      border-radius:10px;
+      padding:10px 12px;
+      box-shadow:0 4px 14px rgba(11,99,255,0.04);
+      font-weight:700;
+      color:#0b1220;
+      font-size:14px;
+    }
+
+    /* SERVICES & PRICING */
+    .grid-2{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:16px;
+      box-shadow:0 6px 22px rgba(2,6,23,0.05);
+    }
+    .service{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      margin-bottom:14px;
+    }
+    .service .icon{
+      min-width:42px;
+      height:42px;
+      border-radius:10px;
+      background:linear-gradient(180deg,#f7faff,#eef6ff);
+      display:grid;place-items:center;font-weight:800;color:var(--accent);
+    }
+    .price{
+      font-weight:800;
+      color:var(--accent);
+    }
+
+    /* FORM */
+    form{
+      display:grid;
+      gap:10px;
+    }
+    input[type="text"], input[type="email"], input[type="tel"], select, textarea{
+      width:100%;
+      padding:10px 12px;
+      border-radius:10px;
+      border:1px solid #e6eefc;
+      background:#fff;
+      font-size:15px;
+    }
+    textarea{min-height:110px;resize:vertical}
+    button.primary{
+      background:var(--accent);
+      color:white;border:0;padding:12px;border-radius:10px;font-weight:700;
+      cursor:pointer;font-size:15px;
+    }
+    .muted{color:var(--muted);font-size:13px}
+
+    /* FOOTER */
+    footer{
+      margin-top:28px;
+      padding:20px;
+      border-radius:12px;
+      background:linear-gradient(180deg,#fff,#fbfbff);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+    }
+    .legal{font-size:13px;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:880px){
+      .grid-2{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      .hero-stats{justify-content:space-between}
+    }
+  </style>
+</head>
+<body>
+  <div class="site" role="main">
+    <header>
+      <a class="brand" href="#home" aria-label="Sparkle Palace home">
+        <div class="logo">SP</div>
+        <div>
+          <h1>Sparkle Palace</h1>
+          <p>Affordable • Reliable • Detailed</p>
+        </div>
+      </a>
+
+      <nav aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Book Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero-card hero" aria-labelledby="hero-heading">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <span class="tag">Serving Indianapolis</span>
+            <h2 id="hero-heading">Sparkle Palace — Cleaning made simple</h2>
+            <p class="lead">Fast, friendly, and professional cleaning for homes and Airbnbs. Same-day or next-day openings available — we bring supplies and do the heavy lifting.</p>
+
+            <div class="hero-stats" aria-hidden="true">
+              <div class="stat">✅ 30+ happy cleanings</div>
+              <div class="stat">🕒 Same-day availability</div>
+              <div class="stat">💬 5★ service guarantee</div>
+            </div>
+
+            <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+              <a href="#contact" class="cta" title="Book Sparkle Palace">Book a Clean — 317-804-1361</a>
+              <a href="mailto:taniyacrock11@gmail.com" style="padding:10px 12px;border-radius:10px;background:var(--accent-2);font-weight:700;text-decoration:none;color:#10203b;" aria-label="Email Sparkle Palace">Email Us</a>
+            </div>
+          </div>
+
+          <!-- Quick contact card -->
+          <aside style="min-width:280px" aria-label="Quick contact">
+            <div style="background:linear-gradient(180deg,#ffffff,#fbfdff);border-radius:12px;padding:16px;box-shadow:var(--shadow);">
+              <strong>Quick Quote</strong>
+              <p class="muted">Tell us the type of clean, bedrooms & bathrooms. We’ll send a quote.</p>
+
+              <form id="quick-quote" onsubmit="event.preventDefault(); sendQuickQuote();">
+                <input id="q-name" type="text" placeholder="Your name (optional)" />
+                <input id="q-phone" type="tel" placeholder="Phone or alt. number" />
+                <select id="q-type" aria-label="select service type">
+                  <option value="Basic Clean">Basic Clean</option>
+                  <option value="Deep Clean">Deep Clean</option>
+                  <option value="Move-In/Move-Out">Move-In/Move-Out</option>
+                  <option value="Airbnb Turnover">Airbnb Turnover</option>
+                </select>
+                <input id="q-size" type="text" placeholder="e.g. 2 bed / 1 bath" />
+                <button class="primary" type="submit">Request Quote</button>
+                <p class="muted" style="font-size:12px;margin-top:8px">We will open your email client with a prepared message — no signup required.</p>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SERVICES & PRICING -->
+      <section id="services" style="margin-top:22px" aria-labelledby="services-heading">
+        <h3 id="services-heading" style="margin-bottom:10px">Services</h3>
+        <div class="grid-2">
+          <div class="card" aria-hidden="false">
+            <div class="service">
+              <div class="icon">🏠</div>
+              <div>
+                <strong>Basic Cleaning</strong>
+                <div class="muted">Kitchen, bathrooms, living areas, dusting, trash, floors.</div>
+              </div>
+            </div>
+
+            <div class="service">
+              <div class="icon">🧽</div>
+              <div>
+                <strong>Deep Cleaning</strong>
+                <div class="muted">Extra scrubbing, baseboards, inside appliances, detailed bathrooms.</div>
+              </div>
+            </div>
+
+            <div class="service">
+              <div class="icon">🚚</div>
+              <div>
+                <strong>Move-In / Move-Out</strong>
+                <div class="muted">Top-to-bottom cleaning for empty homes & apartments.</div>
+              </div>
+            </div>
+
+            <div class="service">
+              <div class="icon">🏡</div>
+              <div>
+                <strong>Airbnb Turnovers</strong>
+                <div class="muted">Fast, consistent turnovers with laundry option.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" id="pricing" aria-labelledby="pricing-heading">
+            <h4 id="pricing-heading" style="margin-top:0">Pricing (Starter)</h4>
+            <p class="muted">These are starter rates — final price may vary based on condition and size. Exact quote provided after details are submitted.</p>
+
+            <div style="margin-top:12px">
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                <div>Basic — 1 Bedroom</div>
+                <div class="price">$85</div>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                <div>Basic — 2 Bedroom</div>
+                <div class="price">$120</div>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                <div>Basic — 3 Bedroom</div>
+                <div class="price">$150+</div>
+              </div>
+
+              <hr style="border:none;border-top:1px solid #eef6ff;margin:12px 0">
+
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                <div>Deep Clean (add-on)</div>
+                <div class="price">+$60–$120</div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                <div>Move-In / Move-Out</div>
+                <div class="price">$180–$300+</div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                <div>Airbnb Turnover</div>
+                <div class="price">$70–$120</div>
+              </div>
+
+              <p class="muted" style="margin-top:8px">Add-ons: inside fridge/oven/cabinets, laundry, heavy pet hair removal. Prices listed in the full price list.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" style="margin-top:22px">
+        <div class="card">
+          <h3>About Sparkle Palace</h3>
+          <p class="muted">Sparkle Palace is a local Indianapolis cleaning service owned by Taniya. We focus on fast, friendly, and reliable cleaning for busy homes and short-term rentals. We provide supplies and follow a consistent checklist so your place looks great every time.</p>
+
+          <h4 style="margin-top:14px">Why choose us?</h4>
+          <ul>
+            <li><strong>Reliable:</strong> On-time and professional.</li>
+            <li><strong>Affordable:</strong> Starter prices to help you find the right fit.</li>
+            <li><strong>Detail-oriented:</strong> We follow a checklist and fix any missed items.</li>
+          </ul>
+
+          <p class="muted" style="margin-top:12px">Contact: <a href="tel:+13178041361">317-804-1361</a> • <a href="mailto:taniyacrock11@gmail.com">taniyacrock11@gmail.com</a></p>
+        </div>
+      </section>
+
+      <!-- CONTACT / BOOKING -->
+      <section id="contact" style="margin-top:22px">
+        <div class="grid-2">
+          <div class="card" aria-labelledby="book-heading">
+            <h3 id="book-heading">Book a Cleaning</h3>
+            <p class="muted">Fill the booking form and we’ll open your email client with a pre-filled message so you can send it directly — no account required.</p>
+
+            <form id="booking-form" onsubmit="event.preventDefault(); submitBooking();">
+              <input id="name" type="text" placeholder="Full name" required />
+              <input id="email" type="email" placeholder="Email" required />
+              <input id="phone" type="tel" placeholder="Phone (best contact)" required />
+              <select id="service" required>
+                <option value="">Select service</option>
+                <option>Basic Clean</option>
+                <option>Deep Clean</option>
+                <option>Move-In/Move-Out</option>
+                <option>Airbnb Turnover</option>
+              </select>
+              <input id="beds" type="text" placeholder="Bedrooms (e.g. 2)" />
+              <input id="baths" type="text" placeholder="Bathrooms (e.g. 1)" />
+              <input id="date" type="text" placeholder="Preferred date & time (e.g. Thu 10/8, morning)" />
+              <textarea id="notes" placeholder="Any special requests, access instructions, or pets"></textarea>
+
+              <div style="display:flex;gap:8px;align-items:center">
+                <button class="primary" type="submit">Send Booking Request</button>
+                <div class="muted" style="font-size:13px">Or call: <a href="tel:+13178041361">317-804-1361</a></div>
+              </div>
+            </form>
+            <p class="muted" style="margin-top:10px">New clients: $20 non-refundable deposit required to secure booking (collect via Cash App / Zelle / Apple Pay).</p>
+          </div>
+
+          <div class="card" aria-label="contact details">
+            <h3>Contact</h3>
+            <p class="muted">Sparkle Palace<br>Indianapolis area</p>
+            <p style="margin:6px 0"><strong>Phone:</strong> <a href="tel:+13178041361">317-804-1361</a></p>
+            <p style="margin:6px 0"><strong>Email:</strong> <a href="mailto:taniyacrock11@gmail.com">taniyacrock11@gmail.com</a></p>
+
+            <h4 style="margin-top:12px">Testimonials</h4>
+            <blockquote style="margin:8px 0;padding:10px;border-left:4px solid #eef6ff;background:#fbfdff;border-radius:8px">
+              <strong>"Quick, professional, and my place looked amazing!"</strong>
+              <div class="muted">— First-time client</div>
+            </blockquote>
+
+            <h4 style="margin-top:12px">FAQ</h4>
+            <p class="muted"><strong>Do you bring supplies?</strong> Yes, we bring all standard supplies. If you prefer specific products, please let us know.</p>
+            <p class="muted"><strong>Accepted payments?</strong> Cash, Cash App, Zelle, Apple Pay.</p>
+            <p class="muted"><strong>Cancellation policy?</strong> Please give 24-hour notice to avoid deposit loss.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="legal">© <span id="year"></span> Sparkle Palace — Affordable • Reliable • Detailed</div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <a href="tel:+13178041361" class="muted">Call</a>
+          <a href="mailto:taniyacrock11@gmail.com" class="muted">Email</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Compose & open email for booking form (no backend)
+    function submitBooking(){
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const beds = document.getElementById('beds').value.trim();
+      const baths = document.getElementById('baths').value.trim();
+      const date = document.getElementById('date').value.trim();
+      const notes = document.getElementById('notes').value.trim();
+
+      if(!name || !email || !phone || !service){
+        alert('Please fill your name, email, phone, and select a service.');
+        return;
+      }
+
+      // Construct email body
+      let subject = encodeURIComponent('Booking Request — ' + service + ' — ' + name);
+      let body = encodeURIComponent(
+        `Name: ${name}\nPhone: ${phone}\nEmail: ${email}\nService: ${service}\nBedrooms: ${beds}\nBathrooms: ${baths}\nPreferred date/time: ${date}\n\nNotes:\n${notes}\n\n---\nSent from Sparkle Palace website.`
+      );
+
+      // mailto open
+      window.location.href = `mailto:taniyacrock11@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    // Quick quote handler (opens email client)
+    function sendQuickQuote(){
+      const n = document.getElementById('q-name').value.trim() || 'Name not provided';
+      const p = document.getElementById('q-phone').value.trim() || 'Phone not provided';
+      const t = document.getElementById('q-type').value;
+      const s = document.getElementById('q-size').value.trim() || 'Size not provided';
+
+      const subject = encodeURIComponent(`Quick Quote Request — ${t}`);
+      const body = encodeURIComponent(`Name: ${n}\nPhone: ${p}\nService: ${t}\nSize / notes: ${s}\n\nPlease reply with availability and a quote. Thanks!`);
+
+      window.location.href = `mailto:taniyacrock11@gmail.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
